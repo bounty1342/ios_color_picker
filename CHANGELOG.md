@@ -1,3 +1,7 @@
+## Unreleased
+
+* Update `smooth_page_indicator` to 3.0.0. The picker sets `dotColor` and `activeDotColor` explicitly, so the release's theme-derived default colours do not change its appearance.
+
 ## 3.0.1
 
 * Fix web builds: point the `web` plugin declaration at `native_picker/ios_color_picker_web.dart`, the path the file has had since 3.0.0.
