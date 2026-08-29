@@ -3,6 +3,7 @@
 * Add Swift Package Manager support for iOS and macOS. Sources moved to `ios/ios_color_picker/Sources/ios_color_picker/` and `macos/ios_color_picker/Sources/ios_color_picker/`; the podspecs are repointed so CocoaPods keeps working.
 * Fix `Unsupported operation: Cannot add to an unmodifiable list` when adding a colour to the history on a fresh install: the default palette is a `const` list and was assigned to the mutable history field by reference.
 * Fix the custom picker overflowing the bottom of the screen in landscape on small devices: the sheet is now clamped to the available height and its content scrolls.
+* Update `smooth_page_indicator` to 3.0.0. The picker sets `dotColor` and `activeDotColor` explicitly, so the release's theme-derived default colours do not change its appearance.
 
 ## 3.0.1
 
