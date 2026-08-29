@@ -1,3 +1,7 @@
+## Unreleased
+
+* Fix the custom picker overflowing the bottom of the screen in landscape on small devices: the sheet is now clamped to the available height and its content scrolls.
+
 ## 3.0.1
 
 * Fix web builds: point the `web` plugin declaration at `native_picker/ios_color_picker_web.dart`, the path the file has had since 3.0.0.
