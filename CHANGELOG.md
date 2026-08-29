@@ -1,3 +1,7 @@
+## Unreleased
+
+* Add Swift Package Manager support for iOS and macOS. Sources moved to `ios/ios_color_picker/Sources/ios_color_picker/` and `macos/ios_color_picker/Sources/ios_color_picker/`; the podspecs are repointed so CocoaPods keeps working.
+
 ## 3.0.1
 
 * Fix web builds: point the `web` plugin declaration at `native_picker/ios_color_picker_web.dart`, the path the file has had since 3.0.0.
