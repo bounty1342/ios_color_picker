@@ -1,6 +1,6 @@
 name: ios_color_picker
 description: "A Flutter package that provides an iOS-style color picker UI for every Flutter platform, plus the native iOS color picker on iOS."
-version: 3.0.1
+version: 3.1.0
 homepage: https://github.com/mokhselim/ios_color_picker
 
 environment:

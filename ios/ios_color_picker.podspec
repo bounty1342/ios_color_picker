@@ -4,7 +4,7 @@
 #
 Pod::Spec.new do |s|
   s.name             = 'ios_color_picker'
-  s.version          = '3.0.0'
+  s.version          = '3.1.0'
   s.summary          = 'An iOS-style color picker Flutter plugin.'
   s.description      = <<-DESC
 Provides an iOS-style color picker UI for Flutter, with access to the native iOS color picker on iOS.

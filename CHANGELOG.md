@@ -1,4 +1,4 @@
-## Unreleased
+## 3.1.0
 
 * Add Swift Package Manager support for iOS and macOS. Sources moved to `ios/ios_color_picker/Sources/ios_color_picker/` and `macos/ios_color_picker/Sources/ios_color_picker/`; the podspecs are repointed so CocoaPods keeps working.
 * Fix `Unsupported operation: Cannot add to an unmodifiable list` when adding a colour to the history on a fresh install: the default palette is a `const` list and was assigned to the mutable history field by reference.
