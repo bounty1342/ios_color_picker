@@ -1,3 +1,7 @@
+## Unreleased
+
+* Fix `Unsupported operation: Cannot add to an unmodifiable list` when adding a colour to the history on a fresh install: the default palette is a `const` list and was assigned to the mutable history field by reference.
+
 ## 3.0.1
 
 * Fix web builds: point the `web` plugin declaration at `native_picker/ios_color_picker_web.dart`, the path the file has had since 3.0.0.
